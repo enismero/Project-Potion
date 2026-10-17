@@ -1,6 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
-using UnityEditor.Toolbars;
+
 
 [System.Serializable] //İNSPECTORDE HER EŞYA İÇİN AYAR KUTULARI EKLEMEK İÇİN
 public class LootDrop

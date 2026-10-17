@@ -3,7 +3,7 @@ using UnityEngine.UI;
 using TMPro;
 using UnityEngine.EventSystems;
 using JetBrains.Annotations;
-using UnityEditor.MPE;
+
 
 //slot kategorileri
 public enum SlotCategory{Storage,Dryer,BottleStand,Pouch,Mortar,s}
